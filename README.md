@@ -2,8 +2,10 @@
 
 [![CI](https://github.com/joaofrancowork/voice-demo-generator/actions/workflows/ci.yml/badge.svg)](https://github.com/joaofrancowork/voice-demo-generator/actions/workflows/ci.yml)
 ![Python](https://img.shields.io/badge/python-3.11%20%7C%203.12-black)
-![Coverage](https://img.shields.io/badge/coverage-98%25-black)
 ![License](https://img.shields.io/badge/license-MIT-black)
+
+> **Origin.** A standalone version of how I make personalised demo videos for prospects at [ELEVA](https://www.eleva-ai.pt).
+> Built in November 2026 with Claude Code as a pair programmer: I set the problem, design and evaluation, reviewed the code and ran every experiment on my own machine. Open [issues](https://github.com/joaofrancowork/voice-demo-generator/issues) list what comes next.
 
 Write a demo as a YAML script and get a narrated, captioned product video in **16:9 and 9:16**.
 Text-to-speech (ElevenLabs, including cloned voices, or local voices), **Whisper word-level
